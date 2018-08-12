@@ -4,3 +4,5 @@
 * [PRU Training from TI](http://processors.wiki.ti.com/index.php/PRU_Training:_Hands-on_Labs)
 * [Example PRU Projects](https://github.com/dinuxbg/pru-gcc-examples)
 
+The [PRU Speak](https://github.com/deepakkarki/pruspeak) project has [firmware](https://github.com/deepakkarki/pruspeak/tree/master/src/pru-firmware) that may serve as an example.
+
