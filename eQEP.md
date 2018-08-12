@@ -5,3 +5,5 @@ Enhanced Quadrature Encoder Pulse
 https://github.com/Teknoman117/beaglebot/tree/master/encoders
 
 https://github.com/Teknoman117/beaglebot/tree/master/encoders/api/c%2B%2B
+
+Also, a [python interface](https://github.com/Teknoman117/beaglebot/blob/master/encoders/api/python/eqep.py)
