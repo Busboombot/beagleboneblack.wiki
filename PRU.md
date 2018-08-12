@@ -1,6 +1,7 @@
 
 * [Example PRU code](https://github.com/jadonk/bone101/tree/gh-pages/examples/extras/pru)
 * [PRU Resources and Training Links](http://beagleboard.org/pru)
+* Long list of [PRU projects](http://processors.wiki.ti.com/index.php/PRU_Projects)
 * http://www.righto.com/2016/08/pru-tips-understanding-beaglebones.html
 * [PRU Training from TI](http://processors.wiki.ti.com/index.php/PRU_Training:_Hands-on_Labs)
 * [More Example PRU Projects](https://github.com/dinuxbg/pru-gcc-examples)
