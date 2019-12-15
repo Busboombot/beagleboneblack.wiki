@@ -5,7 +5,7 @@
 
 
 # Old Notes
-
+* [PRU Stepper Motor Tutorial](https://www.element14.com/community/community/designcenter/single-board-computers/next-genbeaglebone/blog/2019/07/23/beaglebone-control-stepper-motors-with-pru-part-1-intentions)
 * [PRU Cookbook](https://markayoder.github.io/PRUCookbook/)
 * Student guide for [using the PRU](https://www.cs.sfu.ca/CourseCentral/433/bfraser/other/2014-student-howtos/pru-guide.pdf)
 * [Example PRU code](https://github.com/jadonk/bone101/tree/gh-pages/examples/extras/pru)
