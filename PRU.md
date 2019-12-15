@@ -10,5 +10,9 @@
 
 The [PRU Speak](https://github.com/deepakkarki/pruspeak) project has [firmware](https://github.com/deepakkarki/pruspeak/tree/master/src/pru-firmware) that may serve as an example.
 
+# Configuring the PRU
+
+It appears the the PRU can only be enabled with PRU line in the ``/boot/uEnv.txt`` file if the image is flashed to the eMMU. 
+
 
 
