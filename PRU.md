@@ -1,5 +1,5 @@
 
-[PRU Pins](https://elinux.org/Ti_AM33XX_PRUSSv2#Beaglebone_PRU_connections_and_modes)
+[PRU Pins](https://elinux.org/Ti_AM33XX_PRUSSv2#Beaglebone_PRU_connections_and_modes) and all [pins and pinmux modes](http://www.ofitselfso.com/BeagleNotes/BeagleboneBlackP8HeaderPinMuxModes.pdf)
 
 
 
