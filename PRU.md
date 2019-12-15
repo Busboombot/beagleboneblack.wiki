@@ -1,4 +1,11 @@
 
+[PRU Pins](https://elinux.org/Ti_AM33XX_PRUSSv2#Beaglebone_PRU_connections_and_modes)
+
+
+
+
+# Old Notes
+
 * Student guide for [using the PRU](https://www.cs.sfu.ca/CourseCentral/433/bfraser/other/2014-student-howtos/pru-guide.pdf)
 * [Example PRU code](https://github.com/jadonk/bone101/tree/gh-pages/examples/extras/pru)
 * [PRU Resources and Training Links](http://beagleboard.org/pru)
